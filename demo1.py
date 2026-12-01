@@ -1,6 +1,4 @@
-
-
-print(type(25))
-print(type(25.0))
-print(type("25"))
-print(type(True))
+x = 48+34j
+print(type(x))
+print(x.real)
+print(x.imag)
