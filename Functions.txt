@@ -1,0 +1,285 @@
+1. Write a function that takes a name and age, then displays a sentence about the person.
+
+def show_person(name, age):
+    print(name, "is", age, "years old.")
+
+show_person("Asha", 16)
+show_person("Ravi", 20)
+
+2. Write a function that takes a number and returns its last digit.
+
+def last_digit(number):
+    return number % 10
+
+print(last_digit(145))
+print(last_digit(7))
+print(last_digit(2930))
+
+3. Write a function that takes a number and returns the sum of its digits.
+
+def sum_of_digits(number):
+    total = 0
+    number = abs(number)
+
+    while number > 0:
+        total = total + number % 10
+        number = number // 10
+
+    return total
+
+print(sum_of_digits(145))
+print(sum_of_digits(2930))
+print(sum_of_digits(7))
+
+4. Write a function that takes a number and returns the number with its digits reversed.
+
+def reverse_number(number):
+    reversed_num = 0
+    number = abs(number)
+
+    while number > 0:
+        digit = number % 10
+        reversed_num = reversed_num * 10 + digit
+        number = number // 10
+
+    return reversed_num
+
+print(reverse_number(145))
+print(reverse_number(2930))
+print(reverse_number(7))
+
+5. Write a function that checks whether a number is a palindrome.
+
+ef is_palindrome(number):
+    original = abs(number)
+    temp = original
+    reversed_num = 0
+
+    while temp > 0:
+        digit = temp % 10
+        reversed_num = reversed_num * 10 + digit
+        temp = temp // 10
+
+    return original == reversed_num
+
+print(is_palindrome(121))
+print(is_palindrome(145))
+print(is_palindrome(1331))
+print(is_palindrome(7))
+
+6. Write a function that takes a string and returns it in reverse order.
+
+def reverse_string(text):
+    result = ""
+
+    for char in text:
+        result = char + result
+
+    return result
+
+print(reverse_string("python"))
+print(reverse_string("Asha"))
+print(reverse_string("a"))
+
+7. Write a function that counts the vowels in a string.
+
+def count_vowels(text):
+    count = 0
+
+    for letter in text.lower():
+        if letter in "aeiou":
+            count = count + 1
+
+    return count
+
+print(count_vowels("Education"))
+print(count_vowels("Python"))
+print(count_vowels("data science"))
+print(count_vowels("rhythm"))
+
+8. Write a function that checks whether a string contains only digits.
+
+def only_digits(text):
+    if text == "":
+        return False
+
+    for char in text:
+        if char not in "0123456789":
+            return False
+
+    return True
+
+print(only_digits("12345"))
+print(only_digits("12a45"))
+print(only_digits("98 76"))
+print(only_digits(""))
+
+9. Write a function that takes a sentence and returns the number of words in it.
+
+def count_words(sentence):
+    return len(sentence.split())
+
+print(count_words("Python is easy to learn"))
+print(count_words("Hello"))
+print(count_words("  too   many   spaces  "))
+print(count_words(""))
+
+10. Write a function that takes a list and returns its smallest value.
+
+def smallest(numbers):
+    small = numbers[0]
+
+    for num in numbers:
+        if num < small:
+            small = num
+
+    return small
+
+print(smallest([45, 12, 78, 3, 56]))
+print(smallest([-5, 0, 8]))
+print(smallest([10]))
+
+11. Write a function that takes a list and returns the sum of its positive numbers.
+
+def sum_positive(numbers):
+    total = 0
+
+    for num in numbers:
+        if num > 0:
+            total = total + num
+
+    return total
+
+print(sum_positive([5, -3, 8, -1, 4]))
+print(sum_positive([-2, -7, -1]))
+print(sum_positive([10, 0, 20]))
+
+12. Write a function that counts how many times a given value appears in a list.
+
+def count_value(items, target):
+    count = 0
+
+    for item in items:
+        if item == target:
+            count = count + 1
+
+    return count
+
+print(count_value([1, 2, 3, 2, 4, 2], 2))
+print(count_value(["a", "b", "a"], "a"))
+print(count_value([5, 6, 7], 9))
+
+13. Write a function that returns a new list containing only the even numbers from a given list.
+
+def get_evens(numbers):
+    evens = []
+
+    for num in numbers:
+        if num % 2 == 0:
+            evens.append(num)
+
+    return evens
+
+print(get_evens([1, 2, 3, 4, 5, 6]))
+print(get_evens([7, 9, 11]))
+print(get_evens([10, 15, 20, 25, 30]))
+
+14. Write a function that takes a list of names and returns the longest name.
+
+def longest_name(names):
+    longest = names[0]
+
+    for name in names:
+        if len(name) > len(longest):
+            longest = name
+
+    return longest
+
+print(longest_name(["Asha", "Ravi", "Meena", "Kiran"]))
+print(longest_name(["Raju", "Anita", "Priyanka"]))
+print(longest_name(["Sam"]))
+
+15. Write a function that converts a temperature from Celsius to Fahrenheit.
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+print(celsius_to_fahrenheit(0))
+print(celsius_to_fahrenheit(100))
+print(celsius_to_fahrenheit(37))
+print(celsius_to_fahrenheit(-40))
+
+16. Write a function that calculates the area of a circle using its radius.
+
+import math
+
+def circle_area(radius):
+    return math.pi * radius ** 2
+
+print(circle_area(1))
+print(circle_area(5))
+print(circle_area(7))
+
+17. Write a function that calculates the final price after applying a discount percentage.
+
+def final_price(price, discount_percent):
+    discount = price * discount_percent / 100
+    return price - discount
+
+print(final_price(1000, 10))
+print(final_price(500, 20))
+print(final_price(250, 0))
+print(final_price(80, 50))
+
+18. Write a function that takes a number and returns its multiplication table up to 10.
+
+def multiplication_table(number):
+    table = []
+
+    for i in range(1, 11):
+        table.append(number * i)
+
+    return table
+
+print(multiplication_table(5))
+print(multiplication_table(7))
+
+19. Write a function that checks whether a number is prime.
+
+def is_prime(number):
+    if number < 2:
+        return False
+
+    for i in range(2, number):
+        if number % i == 0:
+            return False
+
+    return True
+
+print(is_prime(7))
+print(is_prime(10))
+print(is_prime(2))
+print(is_prime(1))
+print(is_prime(29))
+
+20. Create a library fine calculator using functions:
+    - One function calculates the fine based on days late.
+    - One function displays the fine details.
+    - Call both functions for a sample book return.
+
+def calculate_fine(days_late):
+    if days_late <= 0:
+        return 0
+    return days_late * 2
+
+def display_fine(book_name, days_late, fine):
+    print("----- Library Fine Details -----")
+    print("Book:", book_name)
+    print("Days late:", days_late)
+    print("Fine: Rs.", fine)
+
+book = "Python Basics"
+late = 5
+
+fine = calculate_fine(late)
+display_fine(book, late, fine)
